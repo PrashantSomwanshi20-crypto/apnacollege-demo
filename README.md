@@ -1,3 +1,5 @@
 # apnacollege-demo
 This is my first repository
-Author - Prashant Somwanshi
+Author - Prashant (Apna College)
+
+
